@@ -28,8 +28,8 @@
     },
     {
       "slug": "design-excalidraw-tools",
-      "version": "0.8.0",
-      "checksum": "sha256:adcb54c5616c5bc3fb080ef8caa25d9e1944e5ccea7138bacf148f3e70039f3a"
+      "version": "0.8.1",
+      "checksum": "sha256:7d955bfd35be50a748572b1c45de220569a67c54ccad95e428d8a010eed75bf2"
     },
     {
       "slug": "design-frontend-dev",
@@ -58,8 +58,8 @@
     },
     {
       "slug": "review-code-dev",
-      "version": "2.2.0",
-      "checksum": "sha256:147d372b2360e54b2113d00a21fe0609f4ae653716668f24aedc91d922c77cff"
+      "version": "2.2.1",
+      "checksum": "sha256:88291484eb44677eb62d8b04ead906427e59a3bcfcc55d725a952b825cabbdf0"
     },
     {
       "slug": "setup-granite-tools",
@@ -68,8 +68,8 @@
     },
     {
       "slug": "ship-pr-dev",
-      "version": "1.6.2",
-      "checksum": "sha256:7bff5c980333fce8fa8b091a0f6f51c93f6e8dbb949181e7812976485119a701"
+      "version": "1.6.3",
+      "checksum": "sha256:a337f6db6220ae53d054a483a08852e3279b677d48ce06bbcfe31bc44456529b"
     },
     {
       "slug": "tdd",
@@ -79,7 +79,7 @@
   ],
   "companion_ownership": {
     "app_id": "4353406",
-    "previous_commit_sha": "5905f81fa469ea000fa37c2c0024fd5ca2e616ac",
-    "signature": "zjr6h-lo1P_5x3HsH9g7vZK70bF8z2ROXuFPg-DUCsV9TsJEiz_ny8f7C9OOJLbcg2IvXqvucFWkSyhCvTEKTd2UwpX5INVe3eaHoz1hDy9-muNWkglkPibJQKyscxyj-0s9xWTOa8FNXEsM0ujkdpmcyzjmuwNRejJ12joUa4Dz0k3RlWfLP2nlTS10GJOwynikhl60X_XMH8F9T2F2Gzl1mc73t-RGnAfewimQqzSDByP0KcSS4dVBgPepOmTSjmm0Gv-5VuD8JAJsmz6n_2YWp935uAEAnm4K9QXScCpY9Lv5o2BcQ2tySI38K-5LLvyxFeO6WZXujopQPdWBew"
+    "previous_commit_sha": "cdc86ce2f60fa9f89799d29efa0b7504def6f74d",
+    "signature": "ya8ss0gQ7HhYtALVNjfBL8fn7gAfV3PoCqx64Ep-YhZYq4iq2moWe8fHVXPUv1bf3kPQxdr2hkvHFiESpU3O_wk38zaxG9olEFW_MrKC70AD9dkXCS3XQkSkTyxb9XiqQr97txap83_IwHCgtbw3zXfTAh21zkfo0s42xIWUM8PaC9Pu6jpcxbD4o-HmQj8WgIpvtt22XYecWuiGyvbwjkKa3BjkgMdY2Al0__-Kal4B0n98qEvdV_PK9ddGOrdzsOMovuezQUxcu53DG6pfdKYx8hMzNoqDRLbYFS2jcp3B5PZwj38xAtPhP7nbEyBpu2lXeoGJwKk_4C9J26XlrA"
   }
 }
